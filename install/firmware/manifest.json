@@ -1,14 +1,14 @@
 {
-  "tag": "v0.8.10",
-  "name": "Donut Dongle gameID v0.8.10",
-  "published_at": "2026-11-29T03:05:22Z",
-  "html_url": "https://github.com/svirant/DonutDongle/releases/tag/v0.8.10",
-  "body": "**sd2snes+ Link**\r\n- gameID based profiles now supported.\r\n- Use a \"gameID Consoles\" Address of: ```http://IP-ADDRESS/gameid```\r\n- gameID entries in \"gameDB\" consist of the rom filename without the path or extension.\r\n  - example: `Super Mario World (USA)`\r\n  - clicking \"+\" to add an entry will auto-populate the gameID field from an active game.\r\n- Thanks to @robertofelix and @ludufre\r\n- Project Page: https://sd2snes.ludufre.com/link/\r\n\r\n**Automation**\r\n- \"On detected Profile Change...\" can now be activated with the IR Remote.\r\n- Any button sequence that loads a profile can Wake the RetroTink and Power on the TV.\r\n  - After everything Wakes / Powers On, the last profile entered by the Remote will load. ",
+  "tag": "v0.8.11",
+  "name": "Donut Dongle gameID v0.8.11",
+  "published_at": "2026-11-30T18:43:32Z",
+  "html_url": "https://github.com/svirant/DonutDongle/releases/tag/v0.8.11",
+  "body": "**Files**\r\n- Now Supported:\r\n  - Drag&Drop copies containing Files \"and\" Folders.\r\n  - Deleting nested folders containing files.\r\n- Transfer layout cleanup.\r\n- Great for updating **[Wobbling Pixels](https://bsky.app/profile/wobbling-pixels.bsky.social)** profiles.\r\n  - Type \"Wobbling Pixels\" in Files -> Search to find all files and folders.\r\n  - Cmd or Ctrl-click to select the first and Shift-click to select the last listing and click \"Delete\".\r\n  - Drag&Drop all three folders \"image\", \"mask\" and \"profile\" to **0:/** of the RetroTink SD card.\r\n\r\n**Misc**\r\n- Fixed: Baud selector dropdown would not retract in certain scenarios unless clicking on the top bar.",
   "prerelease": false,
   "full": {
-    "name": "Donut_Dongle_gameID_v0.8.10_full.bin",
-    "size": 2216400,
-    "sha256": "8fcecfbca8f68f4e1aefe21313b3d4f11ceed9b0b6852ca5de2d4538e1fa9eea"
+    "name": "Donut_Dongle_gameID_v0.8.11_full.bin",
+    "size": 2222720,
+    "sha256": "8d4a6e3942c8e4e32c73a337c7641cc10fb075ed3eefff66158dcf77cc2e5e88"
   },
   "recovery": {
     "name": "nora_recovery.bin",
