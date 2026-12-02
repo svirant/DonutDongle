@@ -7,8 +7,8 @@
   "prerelease": false,
   "full": {
     "name": "Donut_Dongle_gameID_v0.8.12_full.bin",
-    "size": 2233440,
-    "sha256": "fe5d27b8f05437393d4779154da67e059959e388b15266c0a09ea05243300916"
+    "size": 2233488,
+    "sha256": "d6deae818018e2d8b0b0e4d7740efde8fd3a5432b5535fc1a29aee0bcc3e378f"
   },
   "recovery": {
     "name": "nora_recovery.bin",
