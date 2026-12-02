@@ -1,14 +1,14 @@
 {
-  "tag": "v0.8.11",
-  "name": "Donut Dongle gameID v0.8.11",
-  "published_at": "2026-11-30T18:43:32Z",
-  "html_url": "https://github.com/svirant/DonutDongle/releases/tag/v0.8.11",
-  "body": "**Files**\r\n- Now Supported:\r\n  - Drag&Drop copies containing Files \"and\" Folders.\r\n  - Deleting nested folders containing files.\r\n- Transfer layout cleanup.\r\n- Great for updating **[Wobbling Pixels](https://bsky.app/profile/wobbling-pixels.bsky.social)** profiles.\r\n  - Type \"Wobbling Pixels\" in Files -> Search to find all files and folders.\r\n  - Cmd or Ctrl-click to select the first and Shift-click to select the last listing and click \"Delete\".\r\n  - Drag&Drop all three folders \"image\", \"mask\" and \"profile\" to **0:/** of the RetroTink SD card.\r\n\r\n**Misc**\r\n- Fixed: Baud selector dropdown would not retract in certain scenarios unless clicking on the top bar.",
+  "tag": "v0.8.12",
+  "name": "Donut Dongle gameID v0.8.12",
+  "published_at": "2026-12-02T15:05:24Z",
+  "html_url": "https://github.com/svirant/DonutDongle/releases/tag/v0.8.12",
+  "body": "**WebCtl**\r\n- Improved overall reconnection responsiveness.\r\n- Significantly faster WAKE button appearance over both USB and HD-15 serial when the RetroTink is asleep and refreshing/returning to WebCtl. Thanks @haxman\r\n\r\n**Files**\r\n- Automatically ignores MacOS metadata files with Drag&Drop copy. Files that start with ._ and .DS_Store files.",
   "prerelease": false,
   "full": {
-    "name": "Donut_Dongle_gameID_v0.8.11_full.bin",
-    "size": 2222720,
-    "sha256": "8d4a6e3942c8e4e32c73a337c7641cc10fb075ed3eefff66158dcf77cc2e5e88"
+    "name": "Donut_Dongle_gameID_v0.8.12_full.bin",
+    "size": 2233440,
+    "sha256": "fe5d27b8f05437393d4779154da67e059959e388b15266c0a09ea05243300916"
   },
   "recovery": {
     "name": "nora_recovery.bin",
