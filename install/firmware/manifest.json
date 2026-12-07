@@ -1,14 +1,14 @@
 {
-  "tag": "v0.8.12",
-  "name": "Donut Dongle gameID v0.8.12",
-  "published_at": "2026-12-02T15:05:24Z",
-  "html_url": "https://github.com/svirant/DonutDongle/releases/tag/v0.8.12",
-  "body": "**WebCtl**\r\n- Improved overall reconnection responsiveness.\r\n- Significantly faster WAKE button appearance over both USB and HD-15 serial when the RetroTink is asleep and refreshing/returning to WebCtl. Thanks @haxman\r\n\r\n**Files**\r\n- Automatically ignores MacOS metadata files with Drag&Drop copy. Files that start with ._ and .DS_Store files.",
+  "tag": "v0.8.13",
+  "name": "Donut Dongle gameID v0.8.13",
+  "published_at": "2026-12-07T17:47:44Z",
+  "html_url": "https://github.com/svirant/DonutDongle/releases/tag/v0.8.13",
+  "body": "**WebCtl**\r\n- \"Update Available\" badge for Experimental Firmware appears immediately after a new WebCtl session or page refresh. No longer has a 10s delay. (If one is available of course)\r\n- Removed slight horizontal page scroll that could occur on the Profiles / Settings tab.\r\n- All unnecessary background polling, now including TV status (if enabled), is suspended while OSD is active.\r\n\r\n**Settings**\r\n- Ability to change hostname without a reflash. Options -> Advanced\r\n- \"Extra Remote Button Profiles\" is now \"IR Remote Mapping\" and allows AUX button remapping as well.\r\n\r\n**Misc**\r\n- Profile Arbitration rule tweaks.",
   "prerelease": false,
   "full": {
-    "name": "Donut_Dongle_gameID_v0.8.12_full.bin",
-    "size": 2233488,
-    "sha256": "d6deae818018e2d8b0b0e4d7740efde8fd3a5432b5535fc1a29aee0bcc3e378f"
+    "name": "Donut_Dongle_gameID_v0.8.13_full.bin",
+    "size": 2255008,
+    "sha256": "ab5af04ea7aefe473fa8068755814e68451ce450b5ec0161501aed40d4fc5fbf"
   },
   "recovery": {
     "name": "nora_recovery.bin",
