@@ -206,7 +206,7 @@ There are plenty of options for PCB manufacturing but I prefer [JLCPCB](https://
 [<img width="400" src="./images/8.png" />](https://svirant.github.io/DonutDongle/images/ibom.html)
 [<img width="378" src="./images/8b.png" />](https://svirant.github.io/DonutDongle/images/ibom.html)
 
-# (2M) baud mod
+<!--- # (2M) baud mod
 - **NOT supported with SVS connected to VGA adapter**
   - ...unless SDA/SDL trace is cut on VGA Adapter, but that disables the SVS's profile sending.
   - SVS runs at 9600 baud which conflicts with 2M regardless.
@@ -215,7 +215,7 @@ There are plenty of options for PCB manufacturing but I prefer [JLCPCB](https://
 <img width="392" src="./images/mod1.JPG" /> <img width="350" src="./images/mod2.JPG" /> <br>
 - Replace R10 (10K) with a 2.2K resistor
 - Remove R9 and bridge pads
-- Connect R1 and R9 as shown with a 2.2K resistor
+- Connect R1 and R9 as shown with a 2.2K resistor -->
 <br><br>
 
 # PCB
