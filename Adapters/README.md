@@ -11,6 +11,10 @@ Gerbers (.zip) files needed for PCB manufacturing listed above.
  - Original design courtesy of "HerraAAV3" from the RetroTink discord.
  - .3MF file listed above 
 
+<p align="left"><img src="../images/sc1.JPG" width="450" alt="">
+<img src="../images/sc2.JPG" width="450" alt=""></p>
+<p align="left"><img src="../images/sc3.JPG" width="450" alt=""></p>
+
 
 ### VGAPassthrough_wSharedSerial "shared serial bus"
  - Passes all video AND non-video signals (Pins 12,15) which allow it to cohabitate with the [Scalable Video Switch](https://scalablevideoswitch.com)
